@@ -1,0 +1,27 @@
+Metadata-Version: 2.4
+Name: cyberops
+Version: 1.0.0
+Summary: Termux-Native Python Cybersecurity Toolkit
+Author: CyberOps Team
+License: MIT
+Project-URL: Homepage, https://github.com/cyberops/termux
+Project-URL: Documentation, https://github.com/cyberops/termux/blob/main/USAGE.md
+Keywords: cybersecurity,termux,android,cli,scanner
+Classifier: Development Status :: 4 - Beta
+Classifier: Environment :: Console
+Classifier: Intended Audience :: Information Technology
+Classifier: License :: OSI Approved :: MIT License
+Classifier: Operating System :: Android
+Classifier: Programming Language :: Python :: 3
+Classifier: Programming Language :: Python :: 3.9
+Classifier: Programming Language :: Python :: 3.10
+Classifier: Programming Language :: Python :: 3.11
+Classifier: Programming Language :: Python :: 3.12
+Classifier: Topic :: Security
+Classifier: Topic :: System :: Networking
+Requires-Python: >=3.9
+Description-Content-Type: text/markdown
+Provides-Extra: rich
+Requires-Dist: rich>=13.0.0; extra == "rich"
+Provides-Extra: dns
+Requires-Dist: dnspython>=2.4.0; extra == "dns"

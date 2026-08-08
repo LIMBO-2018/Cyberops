@@ -1,0 +1,12 @@
+# CYBEROPS Requirements
+# Core functionality uses ONLY Python standard library.
+# This file lists OPTIONAL dependencies that enhance functionality.
+# Install with: python -m pip install -e ".[rich,dns]"
+
+# Optional: Enhanced terminal UI (tables, colors, progress bars)
+# If unavailable, CyberOps falls back to plain text automatically.
+# rich>=13.0.0
+
+# Optional: Advanced DNS resolution
+# If unavailable, CyberOps uses standard library and Termux dnsutils fallback.
+# dnspython>=2.4.0

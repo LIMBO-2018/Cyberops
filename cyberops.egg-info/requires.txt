@@ -1,0 +1,6 @@
+
+[dns]
+dnspython>=2.4.0
+
+[rich]
+rich>=13.0.0
