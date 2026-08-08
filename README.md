@@ -72,7 +72,7 @@ pkg upgrade
 pkg install python python-pip
 
 # 3. Download and extract the project
-tar -xzf cyberops-project.tar.gz
+git clone https://github.com/LIMBO-2018/Cyberops
 cd cyberops-project
 
 # 4. Install CyberOps
